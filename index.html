@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universe Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Universe Simulator</h1>
+  <!-- Control panel for interacting with the simulation -->
+  <div id="controls">
+    <button id="toggleMode">Switch to Digital Life Mode</button>
+    <button id="startPause">Start</button>
+    <button id="reset">Reset</button>
+    <button id="addBody">Add Body</button>
+    <button id="addOrganism" style="display: none;">Add Organism</button>
+    <button id="addFood" style="display: none;">Add Food</button>
+  </div>
+  <!-- The canvas is where all visualisation happens -->
+  <canvas id="simulationCanvas"></canvas>
+
+  <script src="main.js"></script>
+</body>
+</html>
